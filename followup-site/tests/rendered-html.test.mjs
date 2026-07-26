@@ -27,7 +27,7 @@ async function render() {
   );
 }
 
-test("フォローアップページに動画とGitHubリポジトリを掲載する", async () => {
+test("フォローアップページに動画・GitHub・X・noteを掲載する", async () => {
   const response = await render();
   assert.equal(response.status, 200);
   assert.match(response.headers.get("content-type") ?? "", /^text\/html\b/i);
@@ -39,8 +39,14 @@ test("フォローアップページに動画とGitHubリポジトリを掲載�
     html,
     /https:\/\/github\.com\/abel-works-lab\/20260725_Gaslab_webapp/,
   );
+  assert.match(html, /https:\/\/x\.com\/keitaro_aigc/);
+  assert.match(html, /https:\/\/note\.com\/keitaro_aigc/);
+  assert.match(html, /今後のAI活用情報はこちら/);
   assert.match(html, /https:\/\/followup\.example\/og\.png/);
-  assert.doesNotMatch(html, /drive\.google\.com|fincs\.jp/i);
+  assert.doesNotMatch(
+    html,
+    /drive\.google\.com|fincs\.jp|substack\.com|amazon\.co\.jp|s\.lmes\.jp/i,
+  );
 });
 
 test("スターター用プレビューを残さない", async () => {
