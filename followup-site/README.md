@@ -6,8 +6,9 @@
 
 - 限定公開YouTubeセミナー動画
 - 元GitHubリポジトリへのリンク
+- けいたろうのX・noteへのリンク
 
-Google Drive、FINCS、アンケート、追加資料は掲載しません。
+Google Drive、FINCS、アンケート、追加資料、その他の外部リンクは掲載しません。
 
 ## 開発
 

@@ -1,6 +1,8 @@
 const VIDEO_ID = "H3EJzZGU7zg";
 const REPOSITORY_URL =
   "https://github.com/abel-works-lab/20260725_Gaslab_webapp";
+const X_URL = "https://x.com/keitaro_aigc";
+const NOTE_URL = "https://note.com/keitaro_aigc";
 
 export default function Home() {
   return (
@@ -83,6 +85,50 @@ export default function Home() {
               GitHubで見る
               <span aria-hidden="true">↗</span>
             </a>
+          </div>
+        </div>
+      </section>
+
+      <section className="section social-section">
+        <div className="page-shell">
+          <div className="section-heading">
+            <p className="section-number">03</p>
+            <div>
+              <p className="section-kicker">KEEP LEARNING</p>
+              <h2>今後のAI活用情報はこちら</h2>
+            </div>
+          </div>
+
+          <p className="social-intro">
+            けいたろうのX・noteでは、生成AIの最新ニュースから、
+            実務でそのまま使える活用ノウハウまで発信しています。
+            セミナー後の継続学習に、ぜひご活用ください。
+          </p>
+
+          <div className="social-grid">
+            <article className="social-card social-card--x">
+              <p className="social-card__label">X / DAILY UPDATES</p>
+              <h3>最新のAI情報を、タイムリーに。</h3>
+              <p>
+                新しいAIツール、活用事例、セミナー情報を日々お届けしています。
+              </p>
+              <a href={X_URL} target="_blank" rel="noreferrer">
+                Xをフォローする
+                <span aria-hidden="true">↗</span>
+              </a>
+            </article>
+
+            <article className="social-card social-card--note">
+              <p className="social-card__label">NOTE / PRACTICAL KNOWLEDGE</p>
+              <h3>実務に活かすための、深い学びを。</h3>
+              <p>
+                AI活用の考え方や具体的な実践方法を、読みやすい記事でまとめています。
+              </p>
+              <a href={NOTE_URL} target="_blank" rel="noreferrer">
+                noteの記事を読む
+                <span aria-hidden="true">↗</span>
+              </a>
+            </article>
           </div>
         </div>
       </section>
